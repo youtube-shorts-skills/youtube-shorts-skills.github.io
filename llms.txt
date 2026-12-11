@@ -1,0 +1,10 @@
+# YouTube Shorts Skills
+
+> Skills gratis de Claude Code y ChatGPT para canales faceless: crea shorts y reels animados con IA y Blender, sin pagar video generativo. Skills nuevos cada semana.
+
+## Skills
+- [Shorts animados con Claude en 3D (Blender)](https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/): Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless, sin pagar IA de video. Repo: https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator
+
+## Recursos
+- [Buscador de nichos faceless](https://nichos-virales.ingenieria.dev/)
+- [@youtubeforpro en X](https://x.com/youtubeforpro)
