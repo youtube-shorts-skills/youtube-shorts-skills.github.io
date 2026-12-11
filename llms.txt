@@ -4,6 +4,7 @@
 
 ## Skills
 - [Shorts animados con Claude en 3D (Blender)](https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/): Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless, sin pagar IA de video. Repo: https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator
+- [Animación pixel art con IA (explicativos)](https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/): Crea animación pixel art con IA gratis: videos explicativos con Claude o ChatGPT, con zoom al cuerpo y en bucle. Repo: https://github.com/youtube-shorts-skills/claude-pixel-art-animation-generator
 
 ## Recursos
 - [Buscador de nichos faceless](https://nichos-virales.ingenieria.dev/)
